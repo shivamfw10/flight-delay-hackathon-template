@@ -348,3 +348,12 @@ MigrationBackup/
 
 # Ionide (cross platform F# VS Code tools) working folder
 .ionide/
+
+# Flight Delay App Specific
+*.pkl.backup
+data/*.backup
+data/temp_*
+.vscode/settings.json
+*.log
+.env
+temp/
